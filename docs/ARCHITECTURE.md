@@ -15,7 +15,7 @@ settings, folders (nested, soft-deleted), blobs, items (kind, status, soft-delet
 
 ## Roadmap
 1. Library, wizard, trash (done)
-2. Video and PDF viewers, notes, canvases (Excalidraw), search (FTS5), YouTube playlist import
+2. Video and PDF viewers, notes, drawing canvases, search (FTS5), YouTube playlist import
 3. Other file viewers, code workspace (editor, terminal, notebooks)
 4. AI core: chunking, embeddings, hybrid retrieval, cited answers, local and OpenRouter backends with idle unload
 5. Transcripts (yt-dlp then local speech-to-text) and web access

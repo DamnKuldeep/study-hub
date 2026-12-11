@@ -1,22 +1,41 @@
 <div align="center">
 
+<img src="docs/screenshots/icon.png" width="96" alt="Study Hub icon">
+
 # Study Hub
 
-**Your files, YouTube playlists and notes in one local library, with an AI that answers from your own material.**
+**One calm place for your PDFs, lecture videos and notes. Local, private, free.**
 
-[**⬇ Download (Windows and Mac)**](../../releases/latest) · [Setup guide](#setup-in-two-minutes) · [Backups](docs/BACKUP.md) · [Build from source](docs/RELEASE.md)
+[**⬇ Download for Windows or Mac**](../../releases/latest) &nbsp;·&nbsp; [Setup](#setup-in-two-minutes) &nbsp;·&nbsp; [Backups](docs/BACKUP.md) &nbsp;·&nbsp; [Build it yourself](#build-from-source)
+
+<img src="docs/screenshots/library.png" width="860" alt="Study Hub library">
 
 </div>
 
-Study Hub is a desktop app for people who study from a pile of PDFs, lecture videos and their own notes. Everything lives in one folder on your computer. There is no account, no cloud and no subscription. You bring your own API keys, and the AI only runs when you press Ask.
+Study Hub is a desktop app for keeping your study material together. Drop in PDFs and documents, import YouTube playlists, write notes, and find anything with one search. Everything lives in a single folder on your computer: no account, no cloud, no subscription.
 
-## What it does
+## What you get
 
-- **Library** – folders for PDFs, images, documents and any other file. Open, annotate and search them.
-- **Pages** – Markdown notes with a `/` menu for headings, tables, tasks, code and drawings. Export to PDF, Markdown or HTML.
-- **YouTube** – import a playlist, watch inside the app, track what you have finished.
-- **Ask** – ask a question and the AI searches your library, reads the right pages (including scanned pages and slides), and answers from your own material. It can also look things up on the web when your files do not cover it, and it tells you which part came from where.
-- **Backup** – one zip holds everything. Download it in Settings, restore it on a new computer.
+- **Library**: folders for PDFs, images, documents and any other file. Open, highlight, annotate and tag.
+- **Notes**: Markdown pages with a `/` menu for headings, tables, checklists, code, formulas and diagrams. Export to PDF, Markdown or HTML.
+- **Videos**: import a YouTube playlist, watch inside the app, take notes pinned to a moment, and track what you have finished.
+- **Search**: one box (`Ctrl K`) across file text, notes and titles.
+- **Themes**: sepia, light, dark and midnight, or match your computer.
+- **Backup**: one zip holds everything. Download it in Settings and restore it on a new computer.
+- **Ask (optional)**: if you add an API key, you can ask questions and get answers drawn from your own files. It is off until you set it up, and everything else works without it.
+
+<table>
+<tr>
+<td><img src="docs/screenshots/notes.png" alt="Notes"></td>
+<td><img src="docs/screenshots/midnight.png" alt="Midnight theme"></td>
+</tr>
+<tr>
+<td align="center">Notes with checklists, formulas and tables</td>
+<td align="center">Midnight theme</td>
+</tr>
+</table>
+
+<sub>Screenshots use sample content.</sub>
 
 ## Setup in two minutes
 
@@ -25,14 +44,18 @@ Study Hub is a desktop app for people who study from a pile of PDFs, lecture vid
    - **Windows:** run the installer. It installs for your user only, so it needs no admin rights. Windows may show a blue "Windows protected your PC" box because the app is not code-signed yet. Click **More info → Run anyway**.
    - **Mac:** open the `.dmg` and drag Study Hub to Applications. The app is not notarized yet, so the first time, right-click it and choose **Open**, then **Open** again. If macOS still refuses, run `xattr -dr com.apple.quarantine "/Applications/Study Hub.app"` in Terminal.
 3. **First launch:** pick where your data should live (the default is fine), then optionally paste your keys. You can skip every key and add them later in Settings.
-4. **Add something** (drop a PDF into the Library) and try **Ask**.
+4. **Add something**: drop a PDF into the Library, or import a playlist.
 
-### Getting keys (all optional, all free tiers)
+<p align="center"><img src="docs/screenshots/setup.png" width="420" alt="First-run setup"></p>
+
+### Optional keys
+
+Both are optional. You can skip them and add them later in Settings.
 
 | For | Where | Notes |
 | --- | --- | --- |
-| AI answers (recommended) | [NVIDIA NIM](https://build.nvidia.com/settings/api-keys) | Free developer tier. The default provider. |
-| AI answers (alternative) | [OpenRouter](https://openrouter.ai/keys) | Many models, some free. |
+| Ask feature | [NVIDIA NIM](https://build.nvidia.com/settings/api-keys) | Free developer tier. The default provider. |
+| Ask feature (alternative) | [OpenRouter](https://openrouter.ai/keys) | Many models, some free. |
 | YouTube playlists | [Google Cloud Console](https://console.cloud.google.com/apis/library/youtube.googleapis.com) | Enable "YouTube Data API v3" and create an API key. |
 
 Keys are stored in your system's credential store (Windows Credential Manager or macOS Keychain). They are never written to your data folder, never included in backups, and never sent anywhere except to the provider you chose.
@@ -44,8 +67,8 @@ Everything is in one plain folder: a small `library.db` and a `files/` folder. C
 ## Privacy
 
 - No account, no telemetry, no cloud sync.
-- When you press Ask, only the few passages needed for that question are sent to the AI provider you selected. If that provider's model is busy, another model from the **same provider** is tried. Your data never goes to a provider you did not choose.
-- Web lookups happen only when the agent decides your files do not cover a question.
+- Your files never leave your computer. The only exception is the optional Ask feature: when you press Ask, the few passages needed for that question go to the provider whose key you added, and nowhere else.
+- Web lookups happen only inside Ask, and only when your files do not cover the question.
 
 ## Build from source
 
@@ -64,9 +87,9 @@ The installer appears in `target/release/bundle/` (`nsis` on Windows, `dmg` on M
 ## Project layout
 
 - `crates/core` – pure Rust library (SQLite, file vault, backup). No UI, fully tested.
-- `src-tauri` – thin Tauri shell exposing the core, plus the AI agent in `src/llm`.
+- `src-tauri` – thin Tauri shell exposing the core, plus the optional Ask agent in `src/llm`.
 - `src` – React UI, one folder per feature under `src/features`.
-- `docs/` – [architecture](docs/ARCHITECTURE.md), [AI agent notes](docs/AI.md), [backup format](docs/BACKUP.md), [releasing](docs/RELEASE.md).
+- `docs/` – [architecture](docs/ARCHITECTURE.md), [Ask agent notes](docs/AI.md), [backup format](docs/BACKUP.md), [releasing](docs/RELEASE.md).
 
 ## Platforms
 
