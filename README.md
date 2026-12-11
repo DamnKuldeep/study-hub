@@ -35,7 +35,7 @@ Study Hub is a desktop app for keeping your study material together. Drop in PDF
 </tr>
 </table>
 
-<sub>The playlist is 3Blue1Brown's public "Essence of linear algebra" course. Notes and folders are sample content.</sub>
+<sub>Screenshots show 3Blue1Brown's public "Essence of linear algebra" playlist and an MIT OpenCourseWare lecture, with their YouTube thumbnails. The notes are sample content.</sub>
 
 ## Setup in two minutes
 
