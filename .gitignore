@@ -1,0 +1,14 @@
+node_modules/
+target/
+dist/
+*.log
+.DS_Store
+Thumbs.db
+update*.zip
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+/gen/
+src-tauri/gen/

@@ -1,0 +1,130 @@
+/* One place for every design value. Feature styles use these and never invent their own. */
+:root {
+  /* surfaces: warm paper, not grey */
+  --bg: #f6f5f1;
+  --surface: #ffffff;
+  --surface-2: #efede7;
+  --surface-3: #e7e4dc;
+  --border: #e4e1d9;
+  --border-strong: #cfcbc0;
+  --text: #1c1f1d;
+  --muted: #5d625e;
+  --faint: #686d69;
+  /* one accent (pine green), used for action and selection only */
+  --accent: #2a6b5a;
+  --accent-hover: #235a4b;
+  --accent-text: #ffffff;
+  --accent-soft: #e4f0ec;
+  --accent-ring: rgba(42, 107, 90, 0.35);
+  --dot: rgba(28, 31, 29, 0.09);
+  --doodle: #7b837c;
+  --doodle-accent: #2a6b5a;
+  --glow: none;
+  /* status */
+  --danger: #b42318;
+  --danger-soft: #fbe4e1;
+  --ok-soft: #dcf1e4;
+  --ok-text: #14532d;
+  --warn-soft: #fbefd2;
+  --warn-text: #7a4b00;
+
+  /* spacing (4px base) */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+  /* type */
+  --fs-xs: 12px; --fs-sm: 13px; --fs-md: 14px; --fs-lg: 16px; --fs-xl: 20px; --fs-2xl: 26px;
+  --font: 'Segoe UI Variable Text', 'Segoe UI', 'Inter', -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --font-display: 'Segoe UI Variable Display', 'Segoe UI', 'Inter', -apple-system, 'SF Pro Display', system-ui, sans-serif;
+  --mono: 'Cascadia Code', 'SF Mono', Consolas, 'JetBrains Mono', monospace;
+  /* shape */
+  --radius-sm: 6px; --radius-md: 10px; --radius: 14px; --radius-lg: 18px;
+  /* elevation */
+  --shadow-sm: 0 1px 2px rgba(28, 31, 29, 0.06), 0 1px 1px rgba(28, 31, 29, 0.04);
+  --shadow: 0 10px 30px rgba(28, 31, 29, 0.14), 0 2px 6px rgba(28, 31, 29, 0.06);
+  --shadow-lg: 0 24px 60px rgba(28, 31, 29, 0.22), 0 4px 12px rgba(28, 31, 29, 0.08);
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --dur-fast: 120ms; --dur: 180ms; --dur-slow: 260ms;
+
+  font-family: var(--font);
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #0f1412;
+  --surface: #161d1a;
+  --surface-2: #1d2622;
+  --surface-3: #26312c;
+  --border: #26312b;
+  --border-strong: #35433b;
+  --text: #e9f0ea;
+  --muted: #a6b2a9;
+  --faint: #87948b;
+  --accent: #6fdcb8;
+  --accent-hover: #8be8c8;
+  --accent-text: #08201a;
+  --accent-soft: #173229;
+  --accent-ring: rgba(111, 220, 184, 0.4);
+  --danger: #ff8f84;
+  --danger-soft: #3f2321;
+  --ok-soft: #1a3a28;
+  --ok-text: #93e6ad;
+  --warn-soft: #3d3113;
+  --warn-text: #f5cd72;
+  --dot: rgba(180, 230, 205, 0.09);
+  --doodle: #7f9187;
+  --doodle-accent: #6fdcb8;
+  --glow: radial-gradient(900px 420px at 8% -8%, rgba(111, 220, 184, 0.10), transparent 60%), radial-gradient(700px 380px at 100% 0%, rgba(120, 150, 255, 0.07), transparent 60%);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.025);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.65), 0 4px 12px rgba(0, 0, 0, 0.4);
+  color-scheme: dark;
+}
+
+/* sepia: warm paper, brown ink (light) */
+[data-palette='sepia'] {
+  --bg: #f3ead9;
+  --surface: #fbf5e8;
+  --surface-2: #ede2cb;
+  --surface-3: #e3d5b8;
+  --border: #e0d3b6;
+  --border-strong: #c9b995;
+  --text: #3a2e1f;
+  --muted: #6b5b43;
+  --faint: #77664e;
+  --accent: #9a4f1d;
+  --accent-hover: #823f14;
+  --accent-text: #fff8ee;
+  --accent-soft: #f2dfc4;
+  --accent-ring: rgba(154, 79, 29, 0.35);
+  --dot: rgba(90, 60, 20, 0.12);
+  --doodle: #8f7c5c;
+  --doodle-accent: #9a4f1d;
+}
+
+/* midnight: deep blue ink (dark) */
+[data-palette='midnight'] {
+  --bg: #0b1020;
+  --surface: #11182b;
+  --surface-2: #182138;
+  --surface-3: #212c48;
+  --border: #212b45;
+  --border-strong: #31405f;
+  --text: #e8edfb;
+  --muted: #a3afcb;
+  --faint: #8895b8;
+  --accent: #8ab4ff;
+  --accent-hover: #a9c6ff;
+  --accent-text: #0a1530;
+  --accent-soft: #17264a;
+  --accent-ring: rgba(138, 180, 255, 0.42);
+  --dot: rgba(150, 175, 255, 0.10);
+  --doodle: #7f8db3;
+  --doodle-accent: #8ab4ff;
+  --glow: radial-gradient(900px 420px at 8% -8%, rgba(138, 180, 255, 0.13), transparent 60%), radial-gradient(700px 380px at 100% 0%, rgba(190, 140, 255, 0.08), transparent 60%);
+}
+
+/* People who ask their system for less motion get none. */
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; --dur: 0ms; --dur-slow: 0ms; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

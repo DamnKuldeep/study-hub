@@ -1,0 +1,10 @@
+.canvas-panel { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.canvas-bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.canvas-bar > .input { flex: 1; min-width: 160px; }
+.canvas-select { flex: 2; }
+/* Excalidraw switches to its cramped phone layout below ~730px wide or ~500px tall, so keep it roomy. */
+.excalidraw-host { height: max(560px, 72vh); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.canvas-empty { padding: 8px 4px; }
+.canvas-section { display: flex; flex-direction: column; gap: 12px; }
+.canvas-head { display: flex; align-items: center; justify-content: space-between; }
+.canvas-head h2 { font-size: 16px; }

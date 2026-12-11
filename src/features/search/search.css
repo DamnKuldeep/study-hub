@@ -1,0 +1,15 @@
+.palette-backdrop { position: fixed; inset: 0; z-index: 80; background: rgba(14, 18, 16, 0.4); backdrop-filter: blur(4px); animation: fade var(--dur) var(--ease); display: flex; justify-content: center; align-items: flex-start; padding-top: 12vh; }
+.palette { width: min(720px, 92vw); max-height: 70vh; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; animation: pop var(--dur-slow) var(--ease); }
+.palette-input { border: 0; border-bottom: 1px solid var(--border); border-radius: 0; height: 52px; font-size: 16px; padding: 0 18px; }
+.palette-results { overflow: auto; padding: 6px; display: flex; flex-direction: column; gap: 2px; }
+.palette-hit { display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 9px 12px; border: 0; border-radius: var(--radius-md); background: transparent; cursor: pointer; transition: background var(--dur-fast) var(--ease); }
+.palette-hit:hover { background: var(--surface-2); }
+.palette-hit[aria-selected='true'] { background: var(--accent-soft); }
+.palette-kind { flex: none; min-width: 74px; padding-top: 2px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.palette-main { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.palette-title { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.palette-snippet { color: var(--muted); font-size: 13px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.palette-snippet mark { background: rgba(255, 213, 74, 0.55); color: var(--text); border-radius: 3px; padding: 0 1px; }
+.palette-note { padding: 14px 12px; }
+.palette-filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--border); }
+.palette-filters select { height: 30px; max-width: 170px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text); padding: 0 6px; font-size: 12.5px; }
