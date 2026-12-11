@@ -30,20 +30,12 @@ Study Hub is a desktop app for keeping your study material together. Drop in PDF
 <td><img src="docs/screenshots/notes.png" alt="Notes"></td>
 </tr>
 <tr>
-<td align="center">A playlist with its lectures, progress and notes</td>
+<td align="center">A real YouTube playlist, with progress</td>
 <td align="center">Notes with checklists, formulas and tables</td>
-</tr>
-<tr>
-<td><img src="docs/screenshots/midnight.png" alt="Midnight theme"></td>
-<td><img src="docs/screenshots/setup.png" alt="First-run setup"></td>
-</tr>
-<tr>
-<td align="center">Midnight theme (there are four)</td>
-<td align="center">First-run setup</td>
 </tr>
 </table>
 
-<sub>Screenshots use sample content.</sub>
+<sub>The playlist is 3Blue1Brown's public "Essence of linear algebra" course. Notes and folders are sample content.</sub>
 
 ## Setup in two minutes
 
