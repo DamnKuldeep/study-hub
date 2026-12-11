@@ -26,12 +26,20 @@ Study Hub is a desktop app for keeping your study material together. Drop in PDF
 
 <table>
 <tr>
+<td><img src="docs/screenshots/playlist.png" alt="A YouTube playlist with progress"></td>
 <td><img src="docs/screenshots/notes.png" alt="Notes"></td>
-<td><img src="docs/screenshots/midnight.png" alt="Midnight theme"></td>
 </tr>
 <tr>
+<td align="center">A playlist with its lectures, progress and notes</td>
 <td align="center">Notes with checklists, formulas and tables</td>
-<td align="center">Midnight theme</td>
+</tr>
+<tr>
+<td><img src="docs/screenshots/midnight.png" alt="Midnight theme"></td>
+<td><img src="docs/screenshots/setup.png" alt="First-run setup"></td>
+</tr>
+<tr>
+<td align="center">Midnight theme (there are four)</td>
+<td align="center">First-run setup</td>
 </tr>
 </table>
 
@@ -45,8 +53,6 @@ Study Hub is a desktop app for keeping your study material together. Drop in PDF
    - **Mac:** open the `.dmg` and drag Study Hub to Applications. The app is not notarized yet, so the first time, right-click it and choose **Open**, then **Open** again. If macOS still refuses, run `xattr -dr com.apple.quarantine "/Applications/Study Hub.app"` in Terminal.
 3. **First launch:** pick where your data should live (the default is fine), then optionally paste your keys. You can skip every key and add them later in Settings.
 4. **Add something**: drop a PDF into the Library, or import a playlist.
-
-<p align="center"><img src="docs/screenshots/setup.png" width="420" alt="First-run setup"></p>
 
 ### Optional keys
 
